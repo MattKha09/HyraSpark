@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyr En Spak!</title>
+</head>
+<body>
+
+    <header>
+        <h1>HES</h1>
+        <nav>
+            
+                <a href="index.html">Hem</a>
+                <a href="loggin.html">Logga in</a>
+            
+        </nav>
+    </header>
+
+    <main>
+        <div class="loginCont">
+            <h2>Välkommen!</h2>
+            <p>Logga in för att fortsätta.</p>
+
+            <form id="loginForm">
+                <div>
+                    <label for="username">Användarnamn:</label>
+                    <input type="text" id="username" name="username" required> 
+
+                </div>
+                <div>
+                    <label for="password">Lösenord:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit">Logga in</button>
+            </form>
+            <p id="errorMessage"></p>
+        </div>
+
+    </main>
+
+</body>
+</html>
