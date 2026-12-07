@@ -16,8 +16,8 @@ let activRen = null;
 
 hyr1Button.addEventListener("click", () => {
     if (activRen === null) {
-        activRen = "Spark 1";
-        statRenText.textContent = "Du har hyrt Spark 1.";
+        activRen = "Xiaomi Essential";
+        statRenText.textContent = "Du har hyrt Xiaomi Essential.";
     } else {
         alert("Du har redan en aktiv uthyrning. Avsluta den innan du hyr en ny spark.");
     }
@@ -25,8 +25,8 @@ hyr1Button.addEventListener("click", () => {
 
 hyr2Button.addEventListener("click", () => {
     if (activRen === null) {
-        activRen = "Spark 2";
-        statRenText.textContent = "Du har hyrt Spark 2.";
+        activRen = "INMOTION RS";
+        statRenText.textContent = "Du har hyrt INMOTION RS.";
     } else {
         alert("Du har redan en aktiv uthyrning. Avsluta den innan du hyr en ny spark.");
     }
@@ -34,8 +34,8 @@ hyr2Button.addEventListener("click", () => {
 
 hyr3Button.addEventListener("click", () => {
     if (activRen === null) {
-        activRen = "Spark 3";
-        statRenText.textContent = "Du har hyrt Spark 3.";
+        activRen = "Xiaomi 6 ULTRA";
+        statRenText.textContent = "Du har hyrt Xiaomi 6 ULTRA.";
     } else {
         alert("Du har redan en aktiv uthyrning. Avsluta den innan du hyr en ny spark.");
     }
