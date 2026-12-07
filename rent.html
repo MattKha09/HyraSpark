@@ -7,7 +7,9 @@
 </head>
 <body>
     <header>
-        <h1>HES</h1>
+         <h1 id="välkommen"></h1>
+
+ 
         <nav>
             <a href="index.html">Hem</a>
             <a href="rent.html">hyr en spark</a>
@@ -22,22 +24,28 @@
                 <div class="sparkItem">
                     <h3>Spark 1</h3>
                     <p>Status: Tillgänglig</p>
-                    <button>Hyr</button>
+                    <button id="hyr1">Hyr</button>
                 </div>
                 <div class="sparkItem">
                     <h3>Spark 2</h3>
                     <p>Status: Tillgänglig</p>
-                    <button>Hyr</button>
+                    <button id="hyr2">Hyr</button>
                 </div>
                 <div class="sparkItem">
                     <h3>Spark 3</h3>
                     <p>Status: Inte tillgänglig</p>
-                    <button>Hyr</button>
+                    <button id="hyr3">Hyr</button>
                 </div>
         </div>
         <div id="activRen">
             <h3>Aktiva uthyrningar</h3>
-            <p>Du har inga aktiva uthyrningar.</p>
+            <p id="statusren">Du har inga aktiva uthyrningar.</p>
+            <button id="avslutaRen">Avsluta uthyrning</button>
+        </div> 
         </div>
+
+    </main>
+        
+<script src="rent.js"></script>
 </body>
 </html>
