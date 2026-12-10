@@ -5,11 +5,11 @@
 }
 body{
     font-family: Arial, sans-serif;
-    background-color: rgb(244, 247, 246);
-    color: rgb(32, 43, 53);
+    background-color: rgb(0, 0, 0);
+    color: rgb(37, 92, 50);
 }
 header{
-    background-color:rgb(23, 43, 58) ;
+    background-color:rgb(37, 92, 50) ;
     color: white;
     padding: 20px 8%;
     display: flex;
@@ -29,6 +29,7 @@ nav{
 nav a{
     text-decoration: none;
     font-size: 16px;
+    color: white;
 }
 nav a:hover{
     color: rgb(66, 214, 155)
@@ -85,7 +86,7 @@ nav a:hover{
 @media screen and (max-width: 500px) {
     header {
        padding: 15px 5%;
-       width: 75%;
+       width: 90%;
     }
     header h1 {
         font-size: 24px;
@@ -97,7 +98,7 @@ nav a:hover{
         font-size: 14px;
     }
     .loginCont{
-        width: 95%;
+        width: 75%;
         padding: 25px;
         margin: 50px auto;
 

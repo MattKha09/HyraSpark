@@ -6,10 +6,10 @@
 body{
     font-family: Arial, sans-serif;
     background-color: rgb(244, 247, 246);
-    color: rgb(32, 43, 53);
+    color: rgb(37, 92, 50);
 }
 header{
-    background-color:rgb(23, 43, 58) ;
+    background-color:rgb(37, 92, 50) ;
     color: white;
     padding: 20px 8%;
     display: flex;
@@ -29,7 +29,85 @@ nav{
 nav a{
     text-decoration: none;
     font-size: 16px;
+    color: white;
 }
 nav a:hover{
     color: rgb(66, 214, 155)
+}
+
+.renCont{
+   text-align: center; 
+   padding: 60px 20px;
+   margin: 0 auto;
+   
+}
+.renCont h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.renCont > p{
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.sparkList{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.sparkItem{
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+}
+.sparkItem h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.sparkItem p{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+button{
+    background-color: rgb(37, 92, 50);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(66, 214, 155);
+}
+#activRen{
+    max-width: 550px;
+    margin: 50px auto 0;
+    padding: 20px;
+    border-radius: 8px;
+
+}
+#activRen h3{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+#activRen p{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+#avslutaRen{
+    margin-top: 10px;
+}
+#avslutaRen:hover{
+    background-color: rgb(255, 0, 0);
+}
+#faktura{
+    max-width: 550px;
+    margin-top: 50px;
+   
+    padding: 20px;
+    border-radius: 8px;
 }
