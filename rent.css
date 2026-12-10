@@ -5,8 +5,8 @@
 }
 body{
     font-family: Arial, sans-serif;
-    background-color: rgb(244, 247, 246);
-    color: rgb(37, 92, 50);
+    background-color: rgb(0, 0, 0);
+    color: rgb(20, 194, 60);
 }
 header{
     background-color:rgb(37, 92, 50) ;
@@ -48,6 +48,10 @@ nav a:hover{
 .renCont > p{
     font-size: 18px;
     margin-bottom: 40px;
+}
+.rentCont h2,p{
+    text-align: center;
+    padding: 15px;
 }
 
 .sparkList{
@@ -110,4 +114,10 @@ button:hover{
    
     padding: 20px;
     border-radius: 8px;
+}
+
+.sparkList img{
+    width: 180px;
+    height: auto;
+    
 }
