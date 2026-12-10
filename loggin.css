@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(244, 247, 246);
+    color: rgb(32, 43, 53);
+}
+header{
+    background-color:rgb(23, 43, 58) ;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+header h1 {
+    font-size: 32px;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+
+}
+nav a{
+    text-decoration: none;
+    font-size: 16px;
+}
+nav a:hover{
+    color: rgb(66, 214, 155)
+}
+
+.loginCont{
+    background-color: rgb(255, 255, 255);
+    width: 90%; 
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+.loginCont h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color:rgb(23, 43, 58) ;
+}
+.loginCont form div{
+   margin-bottom: 15px;
+}
+.loginCont p{
+    font-size: 14px;
+    color: rgb(32, 43, 53);
+    text-align: center;
+}
+.loginCont label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.loginCont input{
+    width: 95%;
+    padding: 10px;
+    border: 1px solid rgb(32, 43, 53);
+    border-radius: 6px;
+    font-size: 14px;
+}
+.loginCont button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(32, 185, 129);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.loginCont button:hover{
+    background-color: rgb(66, 214, 155);
+}
+
+@media screen and (max-width: 500px) {
+    header {
+       padding: 15px 5%;
+       width: 75%;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    nav{
+        gap: 15px;
+    }
+    nav a{
+        font-size: 14px;
+    }
+    .loginCont{
+        width: 95%;
+        padding: 25px;
+        margin: 50px auto;
+
+    }
+    .loginCont h2{
+        font-size: 24px;
+    }
+    .loginCont input{
+        width: 90%;
+        padding: 8px;
+        font-size: 12px;
+    }
+    .loginCont p{
+        font-size: 12px;
+    }
+    .loginCont button{
+        padding: 8px;
+        font-size: 14px;
+    }
+
+}

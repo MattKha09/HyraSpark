@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    
 }
 body{
     font-family: Arial, sans-serif;
@@ -59,21 +59,26 @@ nav a:hover{
     max-width: 650px;
     height: auto;
     border-radius: 15px;
+    margin: 0 auto;
+    padding: 1px;
 
 }
 
-.start a {
-    display: inline-block;
+.start2 a {
+   
     background-color: rgb(32, 185, 129);
     color: white;
-    padding: 15px, 35px;
+    padding: 15px 35px;
     border-radius: 8px;
     text-decoration: none;
     font-size: 18px;
+    margin-left: 45%;
+   
+    
     
 }
 
-.start a:hover{
+.start2 a:hover{
     color: rgb(66, 214, 155)
 }
 
@@ -111,7 +116,6 @@ nav a:hover{
 
 .fordel {
     display: inline-block;
-    vertical-align: top;
     width: 30%;
     min-height: 160px;
     background-color: white;
@@ -121,5 +125,7 @@ nav a:hover{
 }
 
 @media screen and (max-width: 500px) {
-    
+    .start2 a {
+        margin-left: 28%;
+    }
 }
